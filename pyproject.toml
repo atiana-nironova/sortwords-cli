@@ -1,0 +1,11 @@
+[project]
+name = "sortwords-cli"
+version = "0.1.0"
+description = "Sort newline-delimited words by length and then alphabetically."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "D. Garcia" }]
+license = { text = "MIT" }
+
+[project.scripts]
+sortwords = "sortwords:main"
